@@ -11,6 +11,10 @@ permalink: /about/
 I'm a Postdoctoral Researcher in the <a href="https://www.biomedinfolab.com/">Kim Lab</a>, Department of Biostatistics, Epidemiology and Informatics (DBEI), at the University of Pennsylvania. My research interests are AI Agent in Biomedical Research and Computational Single-cell Immunology.
 
 ### Publication
+- <b>CytoGate-Bench: an LLM benchmark for cross-panel cell gating in cytometry</b> \
+<ins>Jaesik Kim</ins>§, Byounghan Lee§, Namhyuk Ahn, Matei Ionita, Michelle L. McKeague, Matthew E. Lee, Chang-Uk Jeong, Sokratis A. Apostolidis, Amy E. Baxter, Shwetank, Allison R. Greenplate, E. John Wherry, Kyung-Ah Sohn\*, Dokyoon Kim\* \
+<b>bioRxiv</b> 2026 [[Paper](https://doi.org/10.64898/2026.08.24.746336)]
+
 - <b>Deep learning representations of human Immune Health for precision immunology</b> \
 Matthew E Lee, <ins>Jaesik Kim</ins>, Matei Ionita, Michelle McKeague, Jonghyun Lee, Yonghyun Nam, Chang-Uk Jeong, Akira Nair, Edmore T Moyo, Irene Khavin, Keving Wang, Shwetank, Divij E Mathew, Victoria Fang, Benjamin A Fensterheim, Ajinkya Pattekar, Zahabia Rangwala, Amit Bar-Or, Benjamin A Abramoff, Rennie Rhee, Stephen Schuster, Alexander C Huang, Nuala Meyer, Mayaan Levy, Alfred Garfall, Vijay Bhoj, Mary Kaminski, Ali Naji, Enjun Yang, Christopher Cabanski, John Connolly, Leonardo Guercio, Joost Wagenaar, Amy E Baxter, Damian Maseda, Sokratis A. Apostolidis, Mark M Painter, Robert H Vonderheide, Allison R Greenplate\*, Dokyoon Kim\*, E John Wherry\* \
 <b>bioRxiv</b> 2026 [[Paper](https://doi.org/10.64898/2026.07.15.724605)]
