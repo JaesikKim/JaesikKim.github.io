@@ -11,6 +11,10 @@ permalink: /about/
 I'm a Postdoctoral Researcher in the <a href="https://www.biomedinfolab.com/">Kim Lab</a>, Department of Biostatistics, Epidemiology and Informatics (DBEI), at the University of Pennsylvania. My research interests are AI Agent in Biomedical Research and Computational Single-cell Immunology.
 
 ### Publication
+- <b>SIGCell: Sketched Isotropic Gaussianization of Cell Tokens for Transferable Cytometry Set Encoder</b> \
+Chang-Uk Jeong, Matthew Eric Lee, Jonghyun Lee, Akira Nair, Matei Ionita, <ins>Jaesik Kim</ins>, Byounghan Lee, Yonghyun Nam, David A. Smith, Amy E. Baxter, Sokratis A. Apostolidis, Shwetank, Ayman Rezk, Michelle L. McKeague, Allison R. Greenplate, John Wherry, Dokyoon Kim \
+<b>ICLR</b> 2027 [[Paper](https://openreview.net/forum?id=NWJi0waxCm)]
+
 - <b>CytoGate-Bench: an LLM benchmark for cross-panel cell gating in cytometry</b> \
 <ins>Jaesik Kim</ins>§, Byounghan Lee§, Namhyuk Ahn, Matei Ionita, Michelle L. McKeague, Matthew E. Lee, Chang-Uk Jeong, Sokratis A. Apostolidis, Amy E. Baxter, Shwetank, Allison R. Greenplate, E. John Wherry, Kyung-Ah Sohn\*, Dokyoon Kim\* \
 <b>Patterns</b> 2026 (accepted) [[Preprint](https://doi.org/10.64898/2026.08.24.746336)]
