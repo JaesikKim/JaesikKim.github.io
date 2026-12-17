@@ -12,7 +12,7 @@ I'm a Postdoctoral Researcher in the <a href="https://www.biomedinfolab.com/">Ki
 
 ### Publication
 - <b>SIGCell: Sketched Isotropic Gaussianization of Cell Tokens for Transferable Cytometry Set Encoder</b> \
-Chang-Uk Jeong, Matthew Eric Lee, Jonghyun Lee, Akira Nair, Matei Ionita, <ins>Jaesik Kim</ins>, Byounghan Lee, Yonghyun Nam, David A. Smith, Amy E. Baxter, Sokratis A. Apostolidis, Shwetank, Ayman Rezk, Michelle L. McKeague, Allison R. Greenplate, John Wherry, Dokyoon Kim \
+Chang-Uk Jeong, Matthew Eric Lee, Jonghyun Lee, Akira Nair, Matei Ionita, <ins>Jaesik Kim</ins>, Byounghan Lee, Yonghyun Nam, David A. Smith, Amy E. Baxter, Sokratis A. Apostolidis, Shwetank, Ayman Rezk, Michelle L. McKeague, Allison R. Greenplate\*, John Wherry\*, Dokyoon Kim\* \
 <b>ICLR</b> 2027 [[Paper](https://openreview.net/forum?id=NWJi0waxCm)]
 
 - <b>CytoGate-Bench: an LLM benchmark for cross-panel cell gating in cytometry</b> \
